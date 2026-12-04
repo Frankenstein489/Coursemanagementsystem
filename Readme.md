@@ -67,24 +67,6 @@ Open http://localhost:5173, register an account, and sign in. After creating you
 | `ALLOW_REGISTRATION` | Set to `true` to allow `/addUser` | disabled unless `true` |
 | `AUTH_RATE_LIMIT` | Login/register attempts per IP per 15 min | `20` |
 
-## API
-
-All routes are under `/api`. Routes marked 🔒 need a Bearer token.
-
-| Method | Route | Description |
-|---|---|---|
-| GET | `/health` | Health check |
-| POST | `/addUser` | Register (`email`, `password` of 8+ characters) |
-| POST | `/checkUserLogin` | Log in, returns `token` |
-| GET 🔒 | `/getcourse`, `/getcourse/:id` | List or fetch courses |
-| POST 🔒 | `/createcourse`, `/updatecourse/:id`, `/deletecourse/:id` | Change courses |
-| GET 🔒 | `/getstudent`, `/getstudent/:id` | List or fetch students |
-| POST 🔒 | `/createstudent`, `/updatestudent/:id`, `/deletestudent/:id` | Change students |
-| GET 🔒 | `/getteacher`, `/getteacher/:id` | List or fetch teachers |
-| POST 🔒 | `/createteacher`, `/updateteacher/:id`, `/deleteteacher/:id` | Change teachers |
-| GET 🔒 | `/getsubject`, `/getsubject/:id` | List or fetch subjects |
-| POST 🔒 | `/addsubject`, `/updatesubject/:id`, `/deletesubject/:id` | Change subjects |
-
 ## Project structure
 
 ```
